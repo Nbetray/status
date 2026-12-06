@@ -1,7 +1,7 @@
 url: https://minio.nbetray.cn/minio/health/live
 status: up
 code: 200
-responseTime: 431
-lastUpdated: 2026-12-05T04:01:22.024Z
+responseTime: 285
+lastUpdated: 2026-12-06T03:39:53.360Z
 startTime: 2026-10-17T22:43:59.316Z
 generator: Upptime <https://github.com/upptime/upptime>
