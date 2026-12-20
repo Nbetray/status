@@ -1,7 +1,7 @@
 url: https://harbor.nbetray.cn/api/v2.0/health
 status: up
 code: 200
-responseTime: 1113
-lastUpdated: 2026-12-19T01:51:04.960Z
+responseTime: 737
+lastUpdated: 2026-12-20T01:38:56.290Z
 startTime: 2026-10-17T22:44:08.214Z
 generator: Upptime <https://github.com/upptime/upptime>
