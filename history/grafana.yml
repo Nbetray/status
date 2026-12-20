@@ -1,7 +1,7 @@
 url: https://grafana.nbetray.cn/api/health
 status: up
 code: 200
-responseTime: 563
-lastUpdated: 2026-12-19T01:50:41.254Z
+responseTime: 466
+lastUpdated: 2026-12-20T01:38:36.929Z
 startTime: 2026-10-17T22:23:25.816Z
 generator: Upptime <https://github.com/upptime/upptime>
