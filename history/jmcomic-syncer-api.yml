@@ -1,7 +1,7 @@
 url: https://jmcomic-syncer.nbetray.cn/
-status: up
-code: 401
-responseTime: 1263
-lastUpdated: 2026-12-23T03:01:55.515Z
+status: down
+code: 503
+responseTime: 10536
+lastUpdated: 2026-12-23T09:34:02.945Z
 startTime: 2026-10-17T22:44:02.564Z
 generator: Upptime <https://github.com/upptime/upptime>
